@@ -1,4 +1,4 @@
-#Code runs from here, running this calls the code.
+// Code runs from here, running this calls the code.
 
 public class Main {
     public static void main(String[] args) {
