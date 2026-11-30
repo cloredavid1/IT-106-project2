@@ -3,6 +3,7 @@ import javax.swing.JOptionPane;
 
 public class RideShareIPO { public static void main(String[] args) { String[] drivers = {"Driver 1", "Driver 2", "Driver 3"}; int[] seats = {3, 2, 0}; int[] passengers = {0, 1, 3}; String[] music = {"Pop", "Hip-Hop", "R&B"};
 
+displayAvailableRides(drivers, seats, passengers, music);
     // Input
     String pickup = (String) JOptionPane.showInputDialog(null,
             "Select pickup location:", "Pickup", JOptionPane.QUESTION_MESSAGE,
@@ -61,4 +62,28 @@ public class RideShareIPO { public static void main(String[] args) { String[] dr
             + "\nRemaining seats: " + seats[selected]
             + "\nParking per person: $" + String.format("%.2f", costPerPerson));
 }
-}
+    }
+
+    // ALGORITHM METHOD
+
+    public static void displayAvailableRides(String[] drivers, int[] seats,
+                                             int[] passengers, String[] music) {
+
+        System.out.println("===== AVAILABLE RIDES =====");
+
+        for (int i = 0; i < drivers.length; i++) {
+
+            if (seats[i] > 0) {
+                System.out.println("Driver: " + drivers[i]);
+                System.out.println("Available Seats: " + seats[i]);
+                System.out.println("Current Passengers: " + passengers[i]);
+                System.out.println("Music Preference: " + music[i]);
+                System.out.println("-------------------------");
+            } else {
+                System.out.println(drivers[i] + " - RIDE FULL");
+            }
+        }
+    }
+
+} // FINAL CLASS BRACKET
+
