@@ -64,26 +64,4 @@ displayAvailableRides(drivers, seats, passengers, music);
 }
     }
 
-    // ALGORITHM METHOD
-
-    public static void displayAvailableRides(String[] drivers, int[] seats,
-                                             int[] passengers, String[] music) {
-
-        System.out.println("===== AVAILABLE RIDES =====");
-
-        for (int i = 0; i < drivers.length; i++) {
-
-            if (seats[i] > 0) {
-                System.out.println("Driver: " + drivers[i]);
-                System.out.println("Available Seats: " + seats[i]);
-                System.out.println("Current Passengers: " + passengers[i]);
-                System.out.println("Music Preference: " + music[i]);
-                System.out.println("-------------------------");
-            } else {
-                System.out.println(drivers[i] + " - RIDE FULL");
-            }
-        }
-    }
-
-} // FINAL CLASS BRACKET
 
